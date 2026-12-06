@@ -399,7 +399,7 @@
 
     navRowEl.style.display = "flex";
 
-    if (stepObj && stepObj.final){
+    if ((state.mode === "parent" && state.answers.safe === "no" && state.step === 2) || stepObj?.final){
       showFinal(state.mode, state.answers);
       return;
     }
